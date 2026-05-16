@@ -1,0 +1,20 @@
+Open the GitHub make new repo.
+open vs code make file of app.py
+git add .,git commit,git push
+make a folder with .GitHub(spelling should be correct otherwise not idententfly) inside make folder of workflows
+inside create file ci.yaml
+operating system ubuntu-latest use 
+again open GitHub click on action go and click the new workflow
+create a file _test.py
+git add , git commit (CI implemented) , git psuh
+again open the git repo go in your project
+click on action 
+there is CI implemented which are run  in name of test
+
+in this project i phase problem:
+1.streamlit not working i am doing the uninstall then re install steamlit
+
+
+one key point:
+company pay money not basis of code writing pay on the basis of debugging the code 
+and find the solution of your problem statement.
